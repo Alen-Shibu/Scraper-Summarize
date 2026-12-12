@@ -1,0 +1,9 @@
+{
+  "name": "ai-web-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm install --prefix server && npm install --prefix client --include=dev && npm run build --prefix client",
+    "start": "node server/index.js"
+  }
+}
