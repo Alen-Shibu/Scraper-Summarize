@@ -17,8 +17,8 @@ GEMINI_MODEL=gemini-3.5-flash-lite
 
 
 ## Run Locally
-
-npm run build
+in terminal type these
+npm run build,
 npm start
 
 Then open http://localhost:3001
